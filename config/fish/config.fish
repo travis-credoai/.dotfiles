@@ -1,5 +1,8 @@
 fish_vi_key_bindings
 
+# tools installed into ~/.local/bin (claude-mem launcher, others); tracked here instead of relying on universal fish_user_paths
+fish_add_path -g ~/.local/bin
+
 # unset global shadow variables of universal vars we want to rotate 
 set -qg GITHUB_TOKEN; and set -eg GITHUB_TOKEN
 

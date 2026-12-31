@@ -6,7 +6,7 @@ case $1 in
     *) STOW_ACTION="-S" ;;
 esac
 
-for HOME_DIR in git_template editorconfig X11; do
+for HOME_DIR in git_template editorconfig X11 zsh; do
     stow "$STOW_ACTION" \
         -t ~ \
         -d home \
